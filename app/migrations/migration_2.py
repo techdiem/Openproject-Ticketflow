@@ -10,8 +10,6 @@ from commentedconfigparser import CommentedConfigParser
 # --------------------------
 
 def migrate(config: CommentedConfigParser) -> None:
-    config.set("General", "config_version", "2")
-
     section = "OpenProject"
     if not config.has_section(section):
         config.add_section(section)
@@ -25,3 +23,6 @@ def migrate(config: CommentedConfigParser) -> None:
 
     if not config.has_option(section, "use_display_id"):
         config.set(section, "use_display_id", "true")
+
+    config.set("General", "config_version", "2")
+    

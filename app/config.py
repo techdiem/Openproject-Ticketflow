@@ -2,7 +2,6 @@ import sys
 from pathlib import Path
 import importlib.util
 import configparser
-from commentedconfigparser import CommentedConfigParser
 
 LOCAL_PATH = Path(__file__).parent / "config"
 CONTAINER_PATH = Path("/config")
@@ -33,7 +32,7 @@ def get_html_template(name: str) -> str | None:
     return None
 
 
-def run_migration_module(config_parser: CommentedConfigParser, migration_path: Path) -> None:
+def run_migration_module(config_parser, migration_path: Path) -> None:
     """Load and run a migration module from a file path.
 
     The module must expose a `migrate(config_parser)` function.
@@ -65,6 +64,7 @@ except ValueError:
 
 if CURRENT_VERSION < CURRENT_CONFIG_VERSION:
     print(f"Config version {CURRENT_VERSION} detected. Migrating to version {CURRENT_CONFIG_VERSION}.")
+    from commentedconfigparser import CommentedConfigParser
     migrations_dir = Path(__file__).parent / "migrations"
 
     # Use a separate CommentedConfigParser instance for migration to avoid losing comments
