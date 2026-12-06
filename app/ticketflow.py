@@ -1,4 +1,3 @@
-# Version: 2.2.0
 """
 OpenProject-Ticketflow
 Bridge between mail and OpenProject API, to use work packages like a ticket system.

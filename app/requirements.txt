@@ -1,8 +1,8 @@
 beautifulsoup4==4.15.0
-imap-tools==1.13.0
+imap-tools==1.16.0
 mail-parser-reply==1.36
-Markdown==3.10.2
-markdownify==1.2.3
+Markdown==3.11.4
+markdownify==1.2.4
 requests==2.34.2
-urllib3==2.7.0
-commented-configparser==3.0.0
+urllib3==2.8.0
+commented-configparser==3.1.1

@@ -6,7 +6,7 @@ OpenProject mail bridge to use a project as a support ticket application.
 - Bridge OpenProject comments to mail
 - Bridge mail replies to OpenProject comments
 
-Tested on Debian 12 + Docker, Python 3.14, OpenProject 17.5.
+Tested on Debian 12 + Docker, Python 3.15, OpenProject 18.0.
 
 ## Installation
 
